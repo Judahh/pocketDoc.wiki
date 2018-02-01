@@ -1,9 +1,9 @@
-Sistema de Diagnósticos Pocket Doctor
-Especificação dos Casos de Uso
-Especificação do caso de uso: Diagnosticar doença
+= Sistema de Diagnósticos Pocket Doctor =
+= Especificação dos Casos de Uso =
+== Especificação do caso de uso: Diagnosticar doença ==
 
-1.	Diagnosticar doença 
-1.1	Breve Descrição
+=== Diagnosticar doença ===
+==== Breve Descrição ====
 Quando o usuário digitar os sintomas, o sistema pode listar as possíveis doenças, com suas probabilidades.
 2.	Fluxo de Eventos
 2.1	Fluxo Básico 
