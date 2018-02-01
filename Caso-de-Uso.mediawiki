@@ -5,7 +5,7 @@
 === Diagnosticar doença ===
 ==== Breve Descrição ====
 Quando o usuário digitar os sintomas, o sistema pode listar as possíveis doenças, com suas probabilidades.
-2.	Fluxo de Eventos
+=== Fluxo de Eventos ===
 2.1	Fluxo Básico 
 1. O caso de uso começa quando o usuário seleciona a opção "diagnosticar doença".
 2. O usuário digita os sintomas.
