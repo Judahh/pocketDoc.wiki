@@ -6,61 +6,61 @@
 ==== Breve Descrição ====
 Quando o usuário digitar os sintomas, o sistema pode listar as possíveis doenças, com suas probabilidades.
 === Fluxo de Eventos ===
-2.1	Fluxo Básico 
-1. O caso de uso começa quando o usuário seleciona a opção "diagnosticar doença".
-2. O usuário digita os sintomas.
-3. O usuário clica em "diagnosticar".
-4. O sistema calcula as probabilidades de cada possível doença.
-5. O caso de uso termina quando o sistema mostra o resultado do ultimo calculo para o usuário, mas existirá uma lista para cada um dos outros casos, que ao ser selecionada, aquela probabilidade ela também será mostrada.
-2.2	Fluxos Alternativos
-2.2.1	Primeiro fluxo alternativo: Dados inexistentes
-1. Este fluxo se inicia no passo 2 do fluxo básico, quando o usuário digita um sintoma inexistente no banco de dados.
-2. O sistema informa o erro ao usuário, e pede que ele corrija a informação.
-3. O caso de uso continua a partir do passo 3 do fluxo básico. 
-2.2.2	Segundo fluxo alternativo: Ausência de Dados
-1. Este fluxo se inicia no passo 2 do fluxo básico, quando o usuário deixa de digitar pelo menos um sintoma.
-2. O sistema informa o erro ao usuário, e pede que adicione sintomas.
-3. O caso de uso continua a partir do passo 3 do fluxo básico. 
-2.2.3	Terceiro fluxo alternativo: Salvar Suspeita
-1. Este fluxo se inicia no final do fluxo básico quando o usuário, que seja um médico, e ele decida que suspeita é válida, clicar em “salvar suspeita”.
-2. Caso seja um o usuário seja um médico, será salva no histórico deste paciente.
+==== Fluxo Básico ====
+# O caso de uso começa quando o usuário seleciona a opção "diagnosticar doença".
+# O usuário digita os sintomas.
+# O usuário clica em "diagnosticar".
+# O sistema calcula as probabilidades de cada possível doença.
+# O caso de uso termina quando o sistema mostra o resultado do ultimo calculo para o usuário, mas existirá uma lista para cada um dos outros casos, que ao ser selecionada, aquela probabilidade ela também será mostrada.
+==== Fluxos Alternativos ====
+===== Primeiro fluxo alternativo: Dados inexistentes =====
+# Este fluxo se inicia no passo 2 do fluxo básico, quando o usuário digita um sintoma inexistente no banco de dados.
+# O sistema informa o erro ao usuário, e pede que ele corrija a informação.
+# O caso de uso continua a partir do passo 3 do fluxo básico. 
+===== Segundo fluxo alternativo: Ausência de Dados =====
+# Este fluxo se inicia no passo 2 do fluxo básico, quando o usuário deixa de digitar pelo menos um sintoma.
+# O sistema informa o erro ao usuário, e pede que adicione sintomas.
+# O caso de uso continua a partir do passo 3 do fluxo básico. 
+===== Terceiro fluxo alternativo: Salvar Suspeita =====
+# Este fluxo se inicia no final do fluxo básico quando o usuário, que seja um médico, e ele decida que suspeita é válida, clicar em “salvar suspeita”.
+# Caso seja um o usuário seja um médico, será salva no histórico deste paciente.
 
-2.2.4	Quarto fluxo alternativo: Refinar Cálculos Utilizando Características do Paciente
-1.	Este fluxo se inicia após o passo 4 do fluxo básico, quando o usuário, sendo médico, clica em refinar sintomas utilizando características.
-a.	Caso o paciente esteja na lista de contatos e existam suas características, o sistema utilizará estas características no novo cálculo automaticamente.
-b.	Caso o paciente não esteja na lista de contatos, ou não existam suas características, o sistema pedirá que sejam informadas.
-a. Caso o usuário digite suas características como peso, idade, altura, se pratica atividades físicas, se é fumante e afins.
-b. Caso o usuário clique em cancelar, o caso de uso continua a partir do passo 4 do fluxo básico.
-2.	O sistema faz o novo cálculo.
-3.	O caso de uso continua a partir do passo 5 do fluxo básico.
-2.2.5	Quinto fluxo alternativo: Refinar Cálculos Utilizando Características do Usuário
-1.	Este fluxo se inicia após o passo 4 do fluxo básico, quando o usuário clica em refinar sintomas utilizando características.
-a.	Caso existam suas características, o sistema utilizará estas características no novo cálculo automaticamente.
-b.	Caso não existam suas características, o sistema pedirá que sejam informadas.
-a.	Caso o usuário digite suas características como peso, idade, altura, se pratica atividades físicas, se é fumante e afins, o sistema utilizará estas características no novo cálculo.
-b.	Caso o usuário clique em cancelar, o caso de uso continua a partir do passo 4 do fluxo básico.
-2.	O sistema faz o novo cálculo.
-3.	O caso de uso continua a partir do passo 5 do fluxo básico.
-2.2.6	Sexto fluxo alternativo: Refinar Cálculos Utilizando Histórico do Paciente
-1.	Este fluxo se inicia após o passo 2 do fluxo alternativo Refinar Cálculos Utilizando Características do Paciente, quando o usuário, sendo médico, clica em refinar sintomas utilizando histórico.
-a.	Caso o paciente esteja na lista de contatos e exista seu histórico, o sistema utilizará este histórico no novo cálculo automaticamente.
-b.	Caso o paciente não exista seu histórico, o sistema pedirá que sejam informadas.
-a. Caso o usuário digite seu histórico como suspeitas anteriores, doenças anteriores, alergias, histórico familiar, se já fumou e afins.
-b. Caso o usuário clique em cancelar, o caso de uso continua a partir do passo 2 do fluxo alternativo Refinar Cálculos Utilizando Características do Paciente.
-2.	O sistema faz o novo cálculo.
-3.	O caso de uso continua a partir do passo 3 do fluxo alternativo Refinar Cálculos Utilizando Características do Paciente.
-2.2.7	Sétimo fluxo alternativo: Refinar Cálculos Utilizando Histórico do Usuário
-1.	Este fluxo se inicia após o passo 2 do fluxo alternativo Refinar Cálculos Utilizando Características do Usuário, quando o usuário clica em refinar sintomas utilizando histórico.
-a.	Caso exista seu histórico, o sistema utilizará este histórico no novo cálculo automaticamente.
-b.	Caso não exista seu histórico, o sistema pedirá que sejam informadas.
-a. Caso o usuário digite seu histórico como suspeitas anteriores, doenças anteriores, alergias, histórico familiar, se já fumou e afins.
-b. Caso o usuário clique em cancelar, o caso de uso continua a partir do passo 2 do fluxo alternativo Refinar Cálculos Utilizando Características do Usuário.
-2.	O sistema faz o novo cálculo.
-3.	O caso de uso continua a partir do passo 3 do fluxo alternativo Refinar Cálculos Utilizando Características do Usuário.
+===== Quarto fluxo alternativo: Refinar Cálculos Utilizando Características do Paciente =====
+# Este fluxo se inicia após o passo 4 do fluxo básico, quando o usuário, sendo médico, clica em refinar sintomas utilizando características.
+## Caso o paciente esteja na lista de contatos e existam suas características, o sistema utilizará estas características no novo cálculo automaticamente.
+## Caso o paciente não esteja na lista de contatos, ou não existam suas características, o sistema pedirá que sejam informadas.
+### Caso o usuário digite suas características como peso, idade, altura, se pratica atividades físicas, se é fumante e afins.
+### Caso o usuário clique em cancelar, o caso de uso continua a partir do passo 4 do fluxo básico.
+# O sistema faz o novo cálculo.
+# O caso de uso continua a partir do passo 5 do fluxo básico.
+===== Quinto fluxo alternativo: Refinar Cálculos Utilizando Características do Usuário =====
+# Este fluxo se inicia após o passo 4 do fluxo básico, quando o usuário clica em refinar sintomas utilizando características.
+## Caso existam suas características, o sistema utilizará estas características no novo cálculo automaticamente.
+## Caso não existam suas características, o sistema pedirá que sejam informadas.
+### Caso o usuário digite suas características como peso, idade, altura, se pratica atividades físicas, se é fumante e afins, o sistema utilizará estas características no novo cálculo.
+### Caso o usuário clique em cancelar, o caso de uso continua a partir do passo 4 do fluxo básico.
+# O sistema faz o novo cálculo.
+# O caso de uso continua a partir do passo 5 do fluxo básico.
+===== Sexto fluxo alternativo: Refinar Cálculos Utilizando Histórico do Paciente =====
+# Este fluxo se inicia após o passo 2 do fluxo alternativo Refinar Cálculos Utilizando Características do Paciente, quando o usuário, sendo médico, clica em refinar sintomas utilizando histórico.
+## Caso o paciente esteja na lista de contatos e exista seu histórico, o sistema utilizará este histórico no novo cálculo automaticamente.
+## Caso o paciente não exista seu histórico, o sistema pedirá que sejam informadas.
+### Caso o usuário digite seu histórico como suspeitas anteriores, doenças anteriores, alergias, histórico familiar, se já fumou e afins.
+### Caso o usuário clique em cancelar, o caso de uso continua a partir do passo 2 do fluxo alternativo Refinar Cálculos Utilizando Características do Paciente.
+# O sistema faz o novo cálculo.
+# O caso de uso continua a partir do passo 3 do fluxo alternativo Refinar Cálculos Utilizando Características do Paciente.
+===== Sétimo fluxo alternativo: Refinar Cálculos Utilizando Histórico do Usuário =====
+# Este fluxo se inicia após o passo 2 do fluxo alternativo Refinar Cálculos Utilizando Características do Usuário, quando o usuário clica em refinar sintomas utilizando histórico.
+## Caso exista seu histórico, o sistema utilizará este histórico no novo cálculo automaticamente.
+## Caso não exista seu histórico, o sistema pedirá que sejam informadas.
+### Caso o usuário digite seu histórico como suspeitas anteriores, doenças anteriores, alergias, histórico familiar, se já fumou e afins.
+### Caso o usuário clique em cancelar, o caso de uso continua a partir do passo 2 do fluxo alternativo Refinar Cálculos Utilizando Características do Usuário.
+# O sistema faz o novo cálculo.
+# O caso de uso continua a partir do passo 3 do fluxo alternativo Refinar Cálculos Utilizando Características do Usuário.
 
-3.	Requerimentos especiais
+# Requerimentos especiais
 Não há.
-4.	Pré-condições
+# Pré-condições
 4.1	Pré-condição um
 O usuário precisa estar logado.
 5.	Pós-condições
