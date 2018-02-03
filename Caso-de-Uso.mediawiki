@@ -58,15 +58,15 @@ Quando o usuário digitar os sintomas, o sistema pode listar as possíveis doen�
 # O sistema faz o novo cálculo.
 # O caso de uso continua a partir do passo 3 do fluxo alternativo Refinar Cálculos Utilizando Características do Usuário.
 
-# Requerimentos especiais
+=== Requerimentos especiais ===
 Não há.
-# Pré-condições
-4.1	Pré-condição um
+=== Pré-condições ===
+==== Pré-condição um ====
 O usuário precisa estar logado.
-5.	Pós-condições
-5.1	Pós-condição um
+=== Pós-condições ===
+==== Pós-condição um ====
 Não há.
-6.	Pontos de extensão
-1. Este fluxo se inicia ao final do fluxo básico, quando o médico tem a doença como confirmada ele pode então clicar em “Confirmar doença”.
-2. O sistema então irá para o caso de uso Confirmar doença.
+=== Pontos de extensão ===
+# Este fluxo se inicia ao final do fluxo básico, quando o médico tem a doença como confirmada ele pode então clicar em “Confirmar doença”.
+# O sistema então irá para o caso de uso Confirmar doença.
 
