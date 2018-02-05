@@ -1,1 +1,1 @@
-[https://github.com/Judahh/pocketDoc/blob/master/doc/principal.html Principal]
+[[File:https://github.com/Judahh/pocketDoc/blob/master/doc/principal.svg|Principal]]
