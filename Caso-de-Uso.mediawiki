@@ -71,23 +71,23 @@ Não há.
 # O sistema então irá para o caso de uso Confirmar doença.
 
 Especificação do caso de uso: Pesquisar doença
-7.	Pesquisar doença 
-7.1	Breve Descrição
+=== Pesquisar doença === 
+==== Breve Descrição ====
 A partir das palavras chaves digitadas pelo usuário, o sistema vai pesquisar no banco de dados a doença relacionada às mesmas.
-8.	Fluxo de Eventos
-8.1	Fluxo Básico
-1. O caso de uso começa quando o usuário seleciona a opção "pesquisar doença".
-2. O usuário escolhe a opção desejada (pesquisar por nome, sintoma, vetor, transmissor).
-3. O usuário digita a pesquisa desejada.
-4. O usuário clica em "pesquisar".
-5. O sistema busca no banco de dados, de acordo com o tipo de pesquisa selecionada pelo usuário, a doença que possua a palavra digitada.
-6. O caso de uso termina quando o sistema mostra o resultado para o usuário.
-8.2	Fluxos Alternativos
+=== Fluxo de Eventos ===
+==== Fluxo Básico ====
+# O caso de uso começa quando o usuário seleciona a opção "pesquisar doença".
+# O usuário escolhe a opção desejada (pesquisar por nome, sintoma, vetor, transmissor).
+# O usuário digita a pesquisa desejada.
+# O usuário clica em "pesquisar".
+# O sistema busca no banco de dados, de acordo com o tipo de pesquisa selecionada pelo usuário, a doença que possua a palavra digitada.
+# O caso de uso termina quando o sistema mostra o resultado para o usuário.
+==== Fluxos Alternativos ====
 Não há.
-9.	Requerimentos especiais
+=== Requerimentos especiais ===
 Não há.
-10.	Pré-condições
-10.1	Pré-condição um
+=== Pré-condições ===
+==== Pré-condição um ====
 O usuário precisa estar logado.
 11.	Pós-condições
 Não há.
