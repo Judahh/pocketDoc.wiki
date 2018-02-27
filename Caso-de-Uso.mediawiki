@@ -89,17 +89,17 @@ Não há.
 === Pré-condições ===
 ==== Pré-condição um ====
 O usuário precisa estar logado.
-11.	Pós-condições
+=== Pós-condições ===
 Não há.
-12.	Pontos de extensão
-12.1	Dados inexistentes e possibilidade de cadastramento pelo usuário
-1. Este fluxo se inicia no passo 4 do fluxo básico, quando o usuário tenta pesquisar por uma palavra inexistente no banco de dados.
-2. O sistema informa o erro ao usuário.
-a. Se o usuário é um médico, e se ele optou pela pesquisa "por nome", o sistema pergunta se ele deseja cadastrar o medicamento digitado.
-       a.1. Se o usuário aceitar, o sistema o redirecionará para a tela de cadastro de medicamentos.
-       a.2. Se o usuário não aceitar, o sistema pede que ele corrija a informação, e o caso de uso
+=== Pontos de extensão ===
+==== Dados inexistentes e possibilidade de cadastramento pelo usuário ====
+# Este fluxo se inicia no passo 4 do fluxo básico, quando o usuário tenta pesquisar por uma palavra inexistente no banco de dados.
+# O sistema informa o erro ao usuário.
+## Se o usuário é um médico, e se ele optou pela pesquisa "por nome", o sistema pergunta se ele deseja cadastrar o medicamento digitado.
+       ### Se o usuário aceitar, o sistema o redirecionará para a tela de cadastro de medicamentos.
+       ### Se o usuário não aceitar, o sistema pede que ele corrija a informação, e o caso de uso
     continua a partir do passo 2 do fluxo básico.
-    b. Se o usuário não é médico, o sistema pede que ele corrija a informação, e o caso de uso
+    ## Se o usuário não é médico, o sistema pede que ele corrija a informação, e o caso de uso
     continua a partir do passo 2 do fluxo básico.
 
 
