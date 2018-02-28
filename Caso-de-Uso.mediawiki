@@ -511,8 +511,8 @@ Se o cadastro não foi cancelado, o sistema salva o compromisso
 ==== Compromisso está gerando choque de horário com outro(s) compromisso(s) ====
 # Este fluxo se inicia no passo 3 do fluxo básico, quando o paciente digita data e hora iguais aos de outro compromisso
 # Ao clicar em adicionar compromisso, o sistema informará que o novo compromisso está dando choque de horário com outro compromisso, e perguntará se o paciente deseja cadastrar mesmo assim.
-       ## Se o paciente aceitar, o sistema salvará o compromisso e retornará para a agenda
-       ## Se o paciente não aceitar, o sistema volta para a tela de cadastro e o paciente pode mudar a data e a hora do compromisso, ou simplesmente cancelar tudo.
+## Se o paciente aceitar, o sistema salvará o compromisso e retornará para a agenda
+## Se o paciente não aceitar, o sistema volta para a tela de cadastro e o paciente pode mudar a data e a hora do compromisso, ou simplesmente cancelar tudo.
 
 
 
