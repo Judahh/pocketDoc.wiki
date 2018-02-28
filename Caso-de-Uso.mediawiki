@@ -98,9 +98,9 @@ Não há.
 ## Se o usuário é um médico, e se ele optou pela pesquisa "por nome", o sistema pergunta se ele deseja cadastrar o medicamento digitado.
 ### Se o usuário aceitar, o sistema o redirecionará para a tela de cadastro de medicamentos.
 ### Se o usuário não aceitar, o sistema pede que ele corrija a informação, e o caso de uso
-    continua a partir do passo 2 do fluxo básico.
+continua a partir do passo 2 do fluxo básico.
 ## Se o usuário não é médico, o sistema pede que ele corrija a informação, e o caso de uso
-    continua a partir do passo 2 do fluxo básico.
+continua a partir do passo 2 do fluxo básico.
 
 
 
