@@ -70,7 +70,7 @@ Não há.
 # Este fluxo se inicia ao final do fluxo básico, quando o médico tem a doença como confirmada ele pode então clicar em “Confirmar doença”.
 # O sistema então irá para o caso de uso Confirmar doença.
 
-Especificação do caso de uso: Pesquisar doença
+= Especificação do caso de uso: Pesquisar doença =
 === Pesquisar doença === 
 ==== Breve Descrição ====
 A partir das palavras chaves digitadas pelo usuário, o sistema vai pesquisar no banco de dados a doença relacionada às mesmas.
@@ -106,81 +106,81 @@ Não há.
 
 
 
-Especificação do caso de uso: Pesquisar medicamento
-13.	Pesquisar medicamento
-13.1	Breve Descrição
+= Especificação do caso de uso: Pesquisar medicamento =
+=== Pesquisar medicamento ===
+==== Breve Descrição ====
 A partir das palavras chaves digitadas pelo usuário, o sistema vai pesquisar no banco de dados o medicamento relacionado às mesmas.
-14.	Fluxo de Eventos
-14.1	Fluxo Básico 
-1. O caso de uso começa quando o usuário seleciona a opção "pesquisar medicamento".
-2. O usuário escolhe a opção desejada (pesquisar por nome, por sintoma).
-3. O usuário digita a pesquisa desejada.
-4. O usuário clica em "pesquisar".
-5. O sistema busca no banco de dados, de acordo com o tipo de pesquisa selecionada pelo usuário, o medicamento que possua a palavra digitada.
-6. O caso de uso termina quando o sistema mostra o resultado para o usuário.
-14.2	Fluxos Alternativos
+=== Fluxo de Eventos ===
+==== Fluxo Básico  ====
+# O caso de uso começa quando o usuário seleciona a opção "pesquisar medicamento".
+# O usuário escolhe a opção desejada (pesquisar por nome, por sintoma).
+# O usuário digita a pesquisa desejada.
+# O usuário clica em "pesquisar".
+# O sistema busca no banco de dados, de acordo com o tipo de pesquisa selecionada pelo usuário, o medicamento que possua a palavra digitada.
+# O caso de uso termina quando o sistema mostra o resultado para o usuário.
+==== Fluxos Alternativos ====
 Não há.
-15.	Requerimentos especiais
+=== Requerimentos especiais ===
 Não há.
-16.	Pré-condições
-16.1	Pré-condição um
+=== Pré-condições ===
+==== Pré-condição um ====
 O usuário precisa estar logado.
-17.	Pós-condições
+=== Pós-condições ===
 Não há.
-18.	Pontos de extensão
-18.1	Dados inexistentes e possibilidade de cadastramento pelo usuário
-1. Este fluxo se inicia no passo 4 do fluxo básico, quando o usuário tenta pesquisar por uma palavra inexistente no banco de dados.
-2. O sistema informa o erro ao usuário.
-a. Se o usuário é um médico, e se ele optou pela pesquisa "por nome", o sistema pergunta se ele deseja cadastrar o medicamento digitado.
-       a.1. Se o usuário aceitar, o sistema o redirecionará para a tela de cadastro de medicamentos.
-       a.2. Se o usuário não aceitar, o sistema pede que ele corrija a informação, e o caso de uso
+=== Pontos de extensão ===
+==== Dados inexistentes e possibilidade de cadastramento pelo usuário ====
+# Este fluxo se inicia no passo 4 do fluxo básico, quando o usuário tenta pesquisar por uma palavra inexistente no banco de dados.
+# O sistema informa o erro ao usuário.
+## Se o usuário é um médico, e se ele optou pela pesquisa "por nome", o sistema pergunta se ele deseja cadastrar o medicamento digitado.
+       ### Se o usuário aceitar, o sistema o redirecionará para a tela de cadastro de medicamentos.
+       ### Se o usuário não aceitar, o sistema pede que ele corrija a informação, e o caso de uso
     continua a partir do passo 2 do fluxo básico.
-    b. Se o usuário não é médico, o sistema pede que ele corrija a informação, e o caso de uso
+    ## Se o usuário não é médico, o sistema pede que ele corrija a informação, e o caso de uso
     continua a partir do passo 2 do fluxo básico.
 
 
 
 
-Especificação do caso de uso: Cadastrar doença
-19.	Cadastrar doença 
-19.1	Breve Descrição
+= Especificação do caso de uso: Cadastrar doença =
+=== Cadastrar doença ===
+==== Breve Descrição ====
 Quando o médico perceber que a doença pesquisada não está cadastrada no sistema, ele poderá cadastrá-la, informando nome, vetor, transmissor, e possíveis sintomas.
-20.	Fluxo de Eventos
-20.1	Fluxo Básico 
-1. O caso de uso começa quando o usuário seleciona a opção "cadastrar doença".
-2. O usuário digita os dados da doença (nome, vetor, transmissor).
-3. Ao final do preenchimento das informações, o usuário clica em "cadastrar". 
-4. O sistema pede a confirmação do cadastramento.
-5. O usuário confirma clicando em "sim".
-6. O sistema pergunta ao usuário se ele deseja associar sintomas à doença.
-7. O usuário clica em "não".
-8. O caso de uso termina quando o sistema mostra para o usuário os dados da nova doença cadastrada.
-20.2	Fluxos Alternativos
-20.2.1	Primeiro fluxo alternativo: Usuário não confirma o cadastro
-1. Este fluxo começa no passo 4 do fluxo básico, quando o usuário clica em "não".
-2. O sistema retorna para a mesma tela de cadastro, com as informações já preenchidas, para que o usuário possa fazer alguma ação.
-a. Se o usuário corrige alguma informação e clica em "cadastrar", o caso de uso continua a partir do passo 6 do fluxo básico.
-b. Se o usuário apenas cancelar ou for para outra página, o sistema não salva os dados preenchidos. 
-20.2.2	Segundo fluxo alternativo: Doença já cadastrada
-1. Este fluxo começa no passo 5 do fluxo básico.
-2. O sistema informa ao usuário que a doença já está cadastrada.
-3. O sistema pergunta se o usuário deseja mudar alguma informação.
-a. Se o usuário clicar em "sim", o sistema retorna para a mesma tela de cadastro, com as informações já preenchidas. O caso de uso retorna para o passo 2 do fluxo básico.
-b. Se o usuário clicar em "não", o sistema volta a página inicial, não salvando os dados preenchidos.
-20.2.3	Terceiro fluxo alternativo: Usuário deseja associar sintomas
-1. Este fluxo começa no passo 6 do fluxo básico, quando o usuário clica em "sim".
-2. O sistema redireciona o usuário para a tela de "associação de sintomas".
-21.	Requerimentos especiais
+=== Fluxo de Eventos ===
+==== Fluxo Básico ====
+# O caso de uso começa quando o usuário seleciona a opção "cadastrar doença".
+# O usuário digita os dados da doença (nome, vetor, transmissor).
+# Ao final do preenchimento das informações, o usuário clica em "cadastrar". 
+# O sistema pede a confirmação do cadastramento.
+# O usuário confirma clicando em "sim".
+# O sistema pergunta ao usuário se ele deseja associar sintomas à doença.
+# O usuário clica em "não".
+# O caso de uso termina quando o sistema mostra para o usuário os dados da nova doença cadastrada.
+==== Fluxos Alternativos ====
+==== Primeiro fluxo alternativo: Usuário não confirma o cadastro ====
+# Este fluxo começa no passo 4 do fluxo básico, quando o usuário clica em "não".
+# O sistema retorna para a mesma tela de cadastro, com as informações já preenchidas, para que o usuário possa fazer alguma ação.
+## Se o usuário corrige alguma informação e clica em "cadastrar", o caso de uso continua a partir do passo 6 do fluxo básico.
+## Se o usuário apenas cancelar ou for para outra página, o sistema não salva os dados preenchidos. 
+==== Segundo fluxo alternativo: Doença já cadastrada ====
+# Este fluxo começa no passo 5 do fluxo básico.
+# O sistema informa ao usuário que a doença já está cadastrada.
+# O sistema pergunta se o usuário deseja mudar alguma informação.
+## Se o usuário clicar em "sim", o sistema retorna para a mesma tela de cadastro, com as informações já preenchidas. O caso de uso retorna para o passo 2 do fluxo básico.
+## Se o usuário clicar em "não", o sistema volta a página inicial, não salvando os dados preenchidos.
+==== Terceiro fluxo alternativo: Usuário deseja associar sintomas =====
+# Este fluxo começa no passo 6 do fluxo básico, quando o usuário clica em "sim".
+# O sistema redireciona o usuário para a tela de "associação de sintomas".
+=== Requerimentos especiais ===
 Não há.
-22.	Pré-condições
-22.1	Primeira pré-condição
+=== Pré-condições ===
+==== Primeira pré-condição ====
 O usuário precisa estar logado.
-22.2	Segunda pré-condição
+==== Segunda pré-condição ====
 O usuário deve ser um médico.
-23.	Pós-condições
-23.1	Pós-condição um
+=== Pós-condições ===
+==== Pós-condição um ====
 Se o cadastro não foi cancelado, então o mesmo foi salvo no banco de dados de doenças.
-24.	Pontos de extensão
+=== Pontos de extensão ===
 Não há.
 
 
@@ -206,41 +206,41 @@ Não há.
 
 
 
-Especificação do caso de uso: Cadastrar sintoma
-25.	Cadastrar sintoma
-25.1	Breve Descrição
+= Especificação do caso de uso: Cadastrar sintoma =
+=== Cadastrar sintoma ===
+==== Breve Descrição ====
 Ao ser descoberto um novo sintoma, que não esteja cadastrado no sistema, o médico poderá cadastrá-lo, informando nome, especificação.
-26.	Fluxo de Eventos
-26.1	Fluxo Básico 
-1. O caso de uso começa quando o usuário seleciona a opção "cadastrar sintoma".
-2. O usuário digita o nome do sintoma.
-3. Ao final do preenchimento das informações, o usuário clica em "cadastrar". 
-4. O sistema pede a confirmação do cadastro.
-5. O usuário confirma clicando em "sim".
-6. O caso de uso termina quando o sistema mostra para o usuário os dados do novo sintoma cadastrado.
-26.2	Fluxos Alternativos
-26.2.1	Primeiro fluxo alternativo: Usuário não confirma o cadastro
-1. Este fluxo começa no passo 4 do fluxo básico, quando o usuário clica em "não".
-2. O sistema retorna para a mesma tela de cadastro, com as informações já preenchidas, para que o usuário possa fazer alguma ação.
-a. Se o usuário corrige alguma informação e clica em "cadastrar", o caso de uso continua a partir do passo 6 do fluxo básico.
-b. Se o usuário apenas cancelar ou for para outra página, o sistema não salva os dados preenchidos. 
-26.2.2	Segundo fluxo alternativo: Sintoma já cadastrado
-1. Este fluxo começa no passo 5 do fluxo básico.
-2. O sistema informa ao usuário que o sintoma já está cadastrado.
-3. O sistema pergunta se o usuário deseja mudar alguma informação.
-a. Se o usuário clicar em "sim", o sistema retorna para a mesma tela de cadastro, com as informações já preenchidas. O caso de uso retorna para o passo 2 do fluxo básico.
-b. Se o usuário clicar em "não", o sistema volta a página inicial, não salvando os dados preenchidos.
-27.	Requerimentos especiais
+=== Fluxo de Eventos ===
+==== Fluxo Básico ====
+# O caso de uso começa quando o usuário seleciona a opção "cadastrar sintoma".
+# O usuário digita o nome do sintoma.
+# Ao final do preenchimento das informações, o usuário clica em "cadastrar". 
+# O sistema pede a confirmação do cadastro.
+# O usuário confirma clicando em "sim".
+# O caso de uso termina quando o sistema mostra para o usuário os dados do novo sintoma cadastrado.
+==== Fluxos Alternativos ====
+==== Primeiro fluxo alternativo: Usuário não confirma o cadastro ====
+# Este fluxo começa no passo 4 do fluxo básico, quando o usuário clica em "não".
+# O sistema retorna para a mesma tela de cadastro, com as informações já preenchidas, para que o usuário possa fazer alguma ação.
+## Se o usuário corrige alguma informação e clica em "cadastrar", o caso de uso continua a partir do passo 6 do fluxo básico.
+## Se o usuário apenas cancelar ou for para outra página, o sistema não salva os dados preenchidos. 
+==== Segundo fluxo alternativo: Sintoma já cadastrado ====
+# Este fluxo começa no passo 5 do fluxo básico.
+# O sistema informa ao usuário que o sintoma já está cadastrado.
+# O sistema pergunta se o usuário deseja mudar alguma informação.
+## Se o usuário clicar em "sim", o sistema retorna para a mesma tela de cadastro, com as informações já preenchidas. O caso de uso retorna para o passo 2 do fluxo básico.
+## Se o usuário clicar em "não", o sistema volta a página inicial, não salvando os dados preenchidos.
+=== Requerimentos especiais ===
 Não há.
-28.	Pré-condições
-28.1	Pré-condição um
+=== Pré-condições ===
+==== Pré-condição um ====
 O usuário precisa estar logado.
-28.2	Segunda pré-condição
+==== Segunda pré-condição ====
 O usuário deve ser um médico.
-29.	Pós-condições
-29.1	Pós-condição um
+=== Pós-condições ===
+==== Pós-condição um ====
 Se o cadastro não foi cancelado, então o mesmo foi salvo no banco de dados de sintomas.
-30.	Pontos de extensão
+=== Pontos de extensão ===
 Não há.
 
 
@@ -268,41 +268,41 @@ Não há.
 
 
 
-Especificação do caso de uso: Cadastrar medicamento
-31.	Cadastrar medicamento
-31.1	Breve Descrição
+= Especificação do caso de uso: Cadastrar medicamento =
+=== Cadastrar medicamento ===
+==== Breve Descrição ====
 Quando o médico perceber que o medicamento pesquisado não está cadastrado no sistema, ele poderá cadastrá-lo, informando nome comum, nome científico, laboratório, bula.
-32.	Fluxo de Eventos
-32.1	Fluxo Básico 
-1. O caso de uso começa quando o usuário seleciona a opção "cadastrar medicamento".
-2. O usuário digita os dados do medicamento (nome comum, nome científico, laboratório, bula).
-3. Ao final do preenchimento das informações, o usuário clica em "cadastrar". 
-4. O sistema pede a confirmação do cadastro.
-5. O usuário confirma clicando em "sim".
-6. O caso de uso termina quando o sistema mostra para o usuário os dados do novo medicamento cadastrado.
-32.2	Fluxos Alternativos
-32.2.1	Primeiro fluxo alternativo: Usuário não confirma o cadastro
-1. Este fluxo começa no passo 4 do fluxo básico, quando o usuário clica em "não".
-2. O sistema retorna para a mesma tela de cadastro, com as informações já preenchidas, para que o usuário possa fazer alguma ação.
-a. Se o usuário corrige alguma informação e clica em "cadastrar", o caso de uso continua a partir do passo 6 do fluxo básico.
-b. Se o usuário apenas cancelar ou for para outra página, o sistema não salva os dados preenchidos. 
-32.2.2	Segundo fluxo alternativo: Medicamento já cadastrado
-1. Este fluxo começa no passo 5 do fluxo básico.
-2. O sistema informa ao usuário que o medicamento já está cadastrado.
-3. O sistema pergunta se o usuário deseja mudar alguma informação.
-a. Se o usuário clicar em "sim", o sistema retorna para a mesma tela de cadastro, com as informações já preenchidas. O caso de uso retorna para o passo 2 do fluxo básico.
-b. Se o usuário clicar em "não", o sistema volta a página inicial, não salvando os dados preenchidos.
-33.	Requerimentos especiais
+=== Fluxo de Eventos ===
+==== Fluxo Básico ====
+# O caso de uso começa quando o usuário seleciona a opção "cadastrar medicamento".
+# O usuário digita os dados do medicamento (nome comum, nome científico, laboratório, bula).
+# Ao final do preenchimento das informações, o usuário clica em "cadastrar". 
+# O sistema pede a confirmação do cadastro.
+# O usuário confirma clicando em "sim".
+# O caso de uso termina quando o sistema mostra para o usuário os dados do novo medicamento cadastrado.
+==== Fluxos Alternativos ====
+==== Primeiro fluxo alternativo: Usuário não confirma o cadastro ====
+# Este fluxo começa no passo 4 do fluxo básico, quando o usuário clica em "não".
+# O sistema retorna para a mesma tela de cadastro, com as informações já preenchidas, para que o usuário possa fazer alguma ação.
+## Se o usuário corrige alguma informação e clica em "cadastrar", o caso de uso continua a partir do passo 6 do fluxo básico.
+## Se o usuário apenas cancelar ou for para outra página, o sistema não salva os dados preenchidos. 
+==== Segundo fluxo alternativo: Medicamento já cadastrado ====
+# Este fluxo começa no passo 5 do fluxo básico.
+# O sistema informa ao usuário que o medicamento já está cadastrado.
+# O sistema pergunta se o usuário deseja mudar alguma informação.
+## Se o usuário clicar em "sim", o sistema retorna para a mesma tela de cadastro, com as informações já preenchidas. O caso de uso retorna para o passo 2 do fluxo básico.
+## Se o usuário clicar em "não", o sistema volta a página inicial, não salvando os dados preenchidos.
+=== Requerimentos especiais ===
 Não há.
-34.	Pré-condições
-34.1	Pré-condição um
+=== Pré-condições ===
+==== Pré-condição um ====
 O usuário precisa estar logado.
-34.2	Segunda pré-condição
+==== Segunda pré-condição ====
 O usuário deve ser um médico.
-35.	Pós-condições
-35.1	Pós-condição um
+=== Pós-condições ===
+==== Pós-condição um ====
 Se o cadastro não foi cancelado, então o mesmo foi salvo no banco de dados de medicamentos.
-36.	Pontos de extensão
+=== Pontos de extensão ===
 Não há.
 
 
@@ -333,75 +333,75 @@ Não há.
 
 
 
-Especificação do caso de uso: Enviar receita médica
-37.	Enviar receita médica
-37.1	Breve Descrição
+= Especificação do caso de uso: Enviar receita médica =
+=== Enviar receita médica ===
+==== Breve Descrição ====
 Ao término do diagnóstico, o médico pode enviar receita, sendo esta já pré-moldada, porém, podendo ser modificada, para a conta do paciente. A receita terá assinatura digital.
-38.	Fluxo de Eventos
-38.1	Fluxo Básico 
-1. O caso de uso começa quando o usuário clica em "enviar receita médica".
-2. O usuário digita as informações da receita (medicamento, instruções de uso).
-3. O usuário procura na sua lista de contatos, o contato para o qual deseja enviar a receita médica.
-4. O usuário clica em "enviar receita".
-5. O sistema pede a confirmação do envio.
-6. O usuário clica em "sim".
-7. O caso de uso termina quando o sistema mostra uma mensagem confirmando que a receita foi enviada.
-38.2	Fluxos Alternativos
-38.2.1	Primeiro fluxo alternativo: Usuário não confirma o envio
-1. Este fluxo começa no passo 5 do fluxo básico, quando o usuário clica em "não".
-2. O sistema retorna para a mesma tela de envio de receita, com as informações já preenchidas, para que o usuário possa fazer alguma ação.
-a. Se o usuário corrige alguma informação, e o caso de uso continua a partir do passo 4 do fluxo básico.
-b. Se o usuário apenas cancelar ou for para outra página, o sistema não salva os dados preenchidos. 
-38.2.2	Segundo fluxo alternativo
-39.	Requerimentos especiais
+=== Fluxo de Eventos ===
+==== Fluxo Básico ====
+# O caso de uso começa quando o usuário clica em "enviar receita médica".
+# O usuário digita as informações da receita (medicamento, instruções de uso).
+# O usuário procura na sua lista de contatos, o contato para o qual deseja enviar a receita médica.
+# O usuário clica em "enviar receita".
+# O sistema pede a confirmação do envio.
+# O usuário clica em "sim".
+# O caso de uso termina quando o sistema mostra uma mensagem confirmando que a receita foi enviada.
+==== Fluxos Alternativos ====
+==== Primeiro fluxo alternativo: Usuário não confirma o envio ====
+# Este fluxo começa no passo 5 do fluxo básico, quando o usuário clica em "não".
+# O sistema retorna para a mesma tela de envio de receita, com as informações já preenchidas, para que o usuário possa fazer alguma ação.
+## Se o usuário corrige alguma informação, e o caso de uso continua a partir do passo 4 do fluxo básico.
+## Se o usuário apenas cancelar ou for para outra página, o sistema não salva os dados preenchidos. 
+==== Segundo fluxo alternativo ====
+=== Requerimentos especiais ===
 Não há.
-40.	Pré-condições
-40.1	Pré-condição um
+=== Pré-condições ===
+==== Pré-condição um ====
 O usuário precisa estar logado.
-40.2	Segunda pré-condição
+==== Segunda pré-condição ====
 O usuário deve ser um médico.
-41.	Pós-condições
+=== Pós-condições ===
 Não há.
-42.	Pontos de extensão
+=== Pontos de extensão ===
 Não há.
 
 
 
-Larissa: Especificação do caso de uso: Cadastrar usuário
-43.	Cadastrar usuário
-43.1	Breve Descrição
+= Larissa: Especificação do caso de uso: Cadastrar usuário =
+=== Cadastrar usuário ===
+==== Breve Descrição ====
 Ao entrar no sistema, caso o usuário não esteja cadastrado, ele acessará a opção de cadastro. Onde informará seus dados de acordo com o perfil escolhido (médico, estudante de medicina, usuário comum...).
-44.	Fluxo de Eventos
-44.1	Fluxo Básico 
-1. O caso de uso começa quando o usuário clica em "cadastre-se".
-2. O usuário digita seu e-mail.
-3. O sistema verifica se o e-mail já está cadastrado. Caso não esteja, ele deixa o usuário prosseguir.
-4. O usuário escolhe o perfil.
-a. Se o usuário escolhe o perfil "médico", ele deve informar o seu número de registro do CRM, que será validado pelo site do conselho regional.
-5. O usuário deve informar seus dados pessoais (login, senha, nome, CPF, RG, endereço, CEP, telefone).
-6. O usuário clica em "cadastrar".
-7. O sistema pede a confirmação do cadastro.
-8. O usuário clica em "sim".
-9. O caso de uso termina quando o sistema mostra uma mensagem confirmando o cadastro.
-44.2	Fluxos Alternativos
-44.2.1	Primeiro fluxo alternativo: Usuário não confirma o cadastro
-1. Este fluxo começa no passo 5 do fluxo básico, quando o usuário clica em "não".
-2. O sistema retorna para a mesma tela de cadastro, com as informações já preenchidas, para que o usuário possa fazer alguma ação.
-a. Se o usuário corrige alguma informação e clica em "cadastrar", o caso de uso continua a partir do passo 7 do fluxo básico.
-b. Se o usuário apenas cancelar ou for para outra página, o sistema não salva os dados preenchidos. 
-44.2.2	Segundo fluxo alternativo: Usuário não preencheu todos os campos obrigatórios
-1. Este fluxo começa no passo 4 do fluxo básico, quando o usuário tenta se cadastrar sem ter preenchidos todas as informações obrigatórias.
-2. O sistema informa o erro ao usuário, pedindo que ele preencha os campos que ainda estão em branco.
-3. O caso de uso continua a partir do passo 3 do fluxo básico.
-45.	Requerimentos especiais
+=== Fluxo de Eventos ===
+==== Fluxo Básico ====
+# O caso de uso começa quando o usuário clica em "cadastre-se".
+# O usuário digita seu e-mail.
+# O sistema verifica se o e-mail já está cadastrado. Caso não esteja, ele deixa o usuário prosseguir.
+# O usuário escolhe o perfil.
+## Se o usuário escolhe o perfil "médico", ele deve informar o seu número de registro do CRM, que será validado pelo site do conselho regional.
+# O usuário deve informar seus dados pessoais (login, senha, nome, CPF, RG, endereço, CEP, telefone).
+# O usuário clica em "cadastrar".
+# O sistema pede a confirmação do cadastro.
+# O usuário clica em "sim".
+# O caso de uso termina quando o sistema mostra uma mensagem confirmando o cadastro.
+==== Fluxos Alternativos ====
+==== Primeiro fluxo alternativo: Usuário não confirma o cadastro ====
+# Este fluxo começa no passo 5 do fluxo básico, quando o usuário clica em "não".
+# O sistema retorna para a mesma tela de cadastro, com as informações já preenchidas, para que o usuário possa fazer alguma ação.
+## Se o usuário corrige alguma informação e clica em "cadastrar", o caso de uso continua a partir do passo 7 do fluxo básico.
+## Se o usuário apenas cancelar ou for para outra página, o sistema não salva os dados preenchidos. 
+==== Segundo fluxo alternativo: Usuário não preencheu todos os campos obrigatórios ====
+# Este fluxo começa no passo 4 do fluxo básico, quando o usuário tenta se cadastrar sem ter preenchidos todas as informações obrigatórias.
+# O sistema informa o erro ao usuário, pedindo que ele preencha os campos que ainda estão em branco.
+# O caso de uso continua a partir do passo 3 do fluxo básico.
+=== Requerimentos especiais ===
 Não há.
-46.	Pré-condições
-46.1	Pré-condição um
+=== Pré-condições ===
+==== Pré-condição um ====
 O usuário não possui cadastro.
-47.	Pós-condições
-47.1	Pós-condição um
+=== Pós-condições ===
+==== Pós-condição um ====
 Se o usuário digitou todas as informações necessárias, e se o cadastro não foi cancelado, então o mesmo foi salvo no banco de dados de usuários.
-48.	Pontos de extensão
+=== Pontos de extensão ===
 Não há.
 
 
@@ -429,90 +429,90 @@ Não há.
 
 
 
-Bruno: Especificação do caso de uso: Associar sintomas
-49.	Associar sintomas
-49.1	Breve Descrição
+= Bruno: Especificação do caso de uso: Associar sintomas =
+=== Associar sintomas ===
+==== Breve Descrição ====
 Quando surgir uma nova doença e já forem conhecidos os seus sintomas, ou quando surgir um novo sintoma para uma doença já existente, o médico poderá associar os sintomas a esta.
-50.	Fluxo de Eventos
-50.1	Fluxo Básico 
-1. O caso de uso começa quando o usuário seleciona a opção "associar sintomas".
-2. O usuário digita o nome da doença(ou sintoma) ao qual deseja associar os sintomas.
-4. O usuário clica em "associar".
-5. O sistema pede que o usuário confirme a ação.
-6. O usuário clica em "sim".
-7.O sistema então irá retornar uma lista de sintomas interligados a aquela doença(Caso sejam as doenças que o usuário deseja saber para um determinado sintoma, exibirá as doenças)
-7. O caso de uso termina quando o sistema mostra uma mensagem confirmando a associação.
-50.2	Fluxos Alternativos
-50.2.1	Primeiro fluxo alternativo: Sintoma/doença não encontrado
-1. Este fluxo começa no passo 4 do fluxo básico, quando o usuário clica em "associar".
-2. O sistema retorna uma mensagem dizendo que o sintoma não foi encontrado, caso seja digitado algum que não esteja na base de dados. 
-3. O usuário poderá novamente digitar um novo sintoma e assim iniciar uma nova busca.
+=== Fluxo de Eventos ===
+==== Fluxo Básico ====
+# O caso de uso começa quando o usuário seleciona a opção "associar sintomas".
+# O usuário digita o nome da doença(ou sintoma) ao qual deseja associar os sintomas.
+# O usuário clica em "associar".
+# O sistema pede que o usuário confirme a ação.
+# O usuário clica em "sim".
+# O sistema então irá retornar uma lista de sintomas interligados a aquela doença(Caso sejam as doenças que o usuário deseja saber para um determinado sintoma, exibirá as doenças)
+# O caso de uso termina quando o sistema mostra uma mensagem confirmando a associação.
+==== Fluxos Alternativos ====
+==== Primeiro fluxo alternativo: Sintoma/doença não encontrado ====
+# Este fluxo começa no passo 4 do fluxo básico, quando o usuário clica em "associar".
+# O sistema retorna uma mensagem dizendo que o sintoma não foi encontrado, caso seja digitado algum que não esteja na base de dados. 
+# O usuário poderá novamente digitar um novo sintoma e assim iniciar uma nova busca.
 
-50.2.2	Segundo fluxo alternativo: não há associação de uma doença/sintoma com determinados sintomas/doenças
-1. Este fluxo começa no passo 4 do fluxo básico, quando o usuário clica em "associar".
-2. O sistema retorna uma mensagem dizendo que o sintoma(ou a doença) não possui associação com nenhum doenças/sintomas.(muito comum quando uma nova doença é descoberta, mas os sintomas ainda não são bem claros)
-3. O usuário poderá novamente digitar um novo sintoma/doença  e assim iniciar uma nova busca.
+==== Segundo fluxo alternativo: não há associação de uma doença/sintoma com determinados sintomas/doenças ====
+# Este fluxo começa no passo 4 do fluxo básico, quando o usuário clica em "associar".
+# O sistema retorna uma mensagem dizendo que o sintoma(ou a doença) não possui associação com nenhum doenças/sintomas.(muito comum quando uma nova doença é descoberta, mas os sintomas ainda não são bem claros)
+# O usuário poderá novamente digitar um novo sintoma/doença  e assim iniciar uma nova busca.
 
-51.	Requerimentos especiais
+=== Requerimentos especiais ===
 Não há.
-52.	Pré-condições
-52.1	Primeira pré-condição
+=== Pré-condições ===
+==== Primeira pré-condição ====
 O usuário precisa estar logado.
-52.2	Segunda pré-condição
+==== Segunda pré-condição ====
 O usuário deve ser um médico.
-53.	Pós-condições
-53.1	Pós-condição um
+=== Pós-condições ===
+==== Pós-condição um ====
 Se a associação não foi cancelada, então a mesma foi salvo no banco de dados de doenças.
 
-54.	Pontos de extensão
+=== Pontos de extensão ===
 Não há
 
 
 
-Especificação do caso de uso: Adicionar Compromisso
-55.	Adicionar Compromisso
-55.1	Breve Descrição
+= Especificação do caso de uso: Adicionar Compromisso =
+=== Adicionar Compromisso ===
+==== Breve Descrição ====
 Quando houver uma novo compromisso para o paciente (consulta, por ex), ele pode adicionar esse compromisso na sua Agenda.
-56.	Fluxo de Eventos
-56.1	Fluxo Básico 
-1. O caso de uso começa quando o paciente seleciona a opção "Ver Agenda"
-2. Ao acessar a agenda, o paciente seleciona a opção "Adicionar Compromisso"
-3. O paciente então digita os dados do compromisso (nome, data, hora, local) 
-4. O paciente então clica em "adicionar"
-5. O sistema emite uma mensagem dizendo que o compromisso foi adicionado com sucesso
-6.O caso de uso termina quando o sistema retorna para a agenda, exibindo todos os compromissos incluindo o que foi adicionado.
-56.2	Fluxos Alternativos
-56.2.1	Primeiro fluxo alternativo: Usuário esquece de preencher campos obrigatórios
-1. Este fluxo começa no passo 3 do fluxo básico, quando o paciente está preenchendo os campos e esquece de algum.
-2. quando o paciente clica em adicionar, o sistema retorna uma mensagem dizendo que campos obrigatórios estão em branco e pede que o paciente os preencha.
-a. Caso o paciente preencha tais dados, o sistema continua a partir do passo 3 e vai até o fim do caso de uso.
-b. Caso ele clique no botão cancelar, o sistema retorna para a agenda de compromissos, sem salvar o novo compromisso.
+=== Fluxo de Eventos ===
+==== Fluxo Básico ====
+# O caso de uso começa quando o paciente seleciona a opção "Ver Agenda"
+# Ao acessar a agenda, o paciente seleciona a opção "Adicionar Compromisso"
+# O paciente então digita os dados do compromisso (nome, data, hora, local) 
+# O paciente então clica em "adicionar"
+# O sistema emite uma mensagem dizendo que o compromisso foi adicionado com sucesso
+# O caso de uso termina quando o sistema retorna para a agenda, exibindo todos os compromissos incluindo o que foi adicionado.
+==== Fluxos Alternativos ====
+==== Primeiro fluxo alternativo: Usuário esquece de preencher campos obrigatórios ====
+# Este fluxo começa no passo 3 do fluxo básico, quando o paciente está preenchendo os campos e esquece de algum.
+# quando o paciente clica em adicionar, o sistema retorna uma mensagem dizendo que campos obrigatórios estão em branco e pede que o paciente os preencha.
+## Caso o paciente preencha tais dados, o sistema continua a partir do passo 3 e vai até o fim do caso de uso.
+## Caso ele clique no botão cancelar, o sistema retorna para a agenda de compromissos, sem salvar o novo compromisso.
 
-56.2.2	Segundo fluxo alternativo: Usuário cancela a ação
-1. Este fluxo começa no passo 2 do fluxo básico, quando o paciente clica em "cancelar"
-2. Quando o paciente clica em cancelar, o sistema retorna para a agenda e aguarda alguma ação do usuário.
+==== Segundo fluxo alternativo: Usuário cancela a ação ====
+# Este fluxo começa no passo 2 do fluxo básico, quando o paciente clica em "cancelar"
+# Quando o paciente clica em cancelar, o sistema retorna para a agenda e aguarda alguma ação do usuário.
 
 
-57.	Requerimentos especiais
+=== Requerimentos especiais ===
 Não há.
-58.	Pré-condições
-58.1	Primeira pré-condição
+=== Pré-condições ===
+==== Primeira pré-condição ====
 O paciente precisa estar logado.
-58.2	Segunda pré-condição
+==== Segunda pré-condição ====
 O paciente deve ser um médico.
-59.	Pós-condições
-59.1	Pós-condição um
+=== Pós-condições ===
+==== Pós-condição um ====
 Se o cadastro não foi cancelado, o sistema salva o compromisso
 	
 
 
 
-60.	Pontos de extensão
-60.1	Compromisso está gerando choque de horário com outro(s) compromisso(s)
-1. Este fluxo se inicia no passo 3 do fluxo básico, quando o paciente digita data e hora iguais aos de outro compromisso
-2. Ao clicar em adicionar compromisso, o sistema informará que o novo compromisso está dando choque de horário com outro compromisso, e perguntará se o paciente deseja cadastrar mesmo assim.
-       a. Se o paciente aceitar, o sistema salvará o compromisso e retornará para a agenda
-       b. Se o paciente não aceitar, o sistema volta para a tela de cadastro e o paciente pode mudar a data e a hora do compromisso, ou simplesmente cancelar tudo.
+=== Pontos de extensão ===
+==== Compromisso está gerando choque de horário com outro(s) compromisso(s) ====
+# Este fluxo se inicia no passo 3 do fluxo básico, quando o paciente digita data e hora iguais aos de outro compromisso
+# Ao clicar em adicionar compromisso, o sistema informará que o novo compromisso está dando choque de horário com outro compromisso, e perguntará se o paciente deseja cadastrar mesmo assim.
+       ## Se o paciente aceitar, o sistema salvará o compromisso e retornará para a agenda
+       ## Se o paciente não aceitar, o sistema volta para a tela de cadastro e o paciente pode mudar a data e a hora do compromisso, ou simplesmente cancelar tudo.
 
 
 
@@ -528,223 +528,223 @@ Se o cadastro não foi cancelado, o sistema salva o compromisso
 
 
 
-	Especificação do caso de uso: Pesquisar Compromisso
-61.	Pesquisar Compromisso
-61.1	Breve Descrição
+= Especificação do caso de uso: Pesquisar Compromisso =
+=== Pesquisar Compromisso ===
+==== Breve Descrição ====
 Quando o paciente precisar consultar quais compromissos ele tem para aquela data, ele pesquisará os mesmos.
-62.	Fluxo de Eventos
-62.1	Fluxo Básico 
-1. O caso de uso começa quando o paciente seleciona a opção "Ver Agenda"
-2. Ao acessar a agenda, o paciente seleciona a opção "Pesquisar Compromisso"
-3. O usuário pode optar por pesquisar o compromisso por nome,  por data ou pelos dois.
-a.Se o paciente optar por nome, o sistema filtrará todos os compromissos que tenham o nome digitado pelo paciente.
-b. Se o paciente optar por data, o sistema filtrará todos os compromissos que tenham a data digitada pelo  paciente
-c.Se o paciente optar por pesquisar pelos dois, o sistema filtrará todos os compromissos que tenham o nome e a data digitada pelo paciente.
-4. O paciente então clica em "pesquisar"
-5. O caso de uso termina quando o  sistema  mostra a quantidade de compromissos encontrados para aquela pesquisa e logo abaixo exibe os mesmos.
-62.2	Fluxos Alternativos
-62.2.1	Primeiro fluxo alternativo: Usuário não preenche nenhum dos campos
-1. Este fluxo começa no passo 3 do fluxo básico, quando o paciente não preenche nenhum dos campos.
-2. Quando o paciente clica em pesquisar, o sistema retorna uma mensagem dizendo que o paciente preencha pelo menos um dos campos para efetuar a busca.
-a. Caso o paciente preencha pelo menos  um dos campos e clique em pesquisar, o sistema irá gerar a busca.
-b. Caso ele clique no botão cancelar, o sistema retorna para a agenda de compromissos.
+=== Fluxo de Eventos ===
+==== Fluxo Básico ====
+# O caso de uso começa quando o paciente seleciona a opção "Ver Agenda"
+# Ao acessar a agenda, o paciente seleciona a opção "Pesquisar Compromisso"
+# O usuário pode optar por pesquisar o compromisso por nome,  por data ou pelos dois.
+## Se o paciente optar por nome, o sistema filtrará todos os compromissos que tenham o nome digitado pelo paciente.
+## Se o paciente optar por data, o sistema filtrará todos os compromissos que tenham a data digitada pelo  paciente
+## Se o paciente optar por pesquisar pelos dois, o sistema filtrará todos os compromissos que tenham o nome e a data digitada pelo paciente.
+# O paciente então clica em "pesquisar"
+# O caso de uso termina quando o  sistema  mostra a quantidade de compromissos encontrados para aquela pesquisa e logo abaixo exibe os mesmos.
+==== Fluxos Alternativos ====
+==== Primeiro fluxo alternativo: Usuário não preenche nenhum dos campos ====
+# Este fluxo começa no passo 3 do fluxo básico, quando o paciente não preenche nenhum dos campos.
+# Quando o paciente clica em pesquisar, o sistema retorna uma mensagem dizendo que o paciente preencha pelo menos um dos campos para efetuar a busca.
+## Caso o paciente preencha pelo menos  um dos campos e clique em pesquisar, o sistema irá gerar a busca.
+## Caso ele clique no botão cancelar, o sistema retorna para a agenda de compromissos.
 
 
-62.2.2	Segundo fluxo alternativo: Usuário cancela a ação
-1. Este fluxo começa no passo 2 do fluxo básico, quando o paciente clica em "cancelar"
-2. Quando o paciente clica em cancelar, o sistema retorna para a agenda e aguarda alguma ação do paciente.
-
-
-
-62.2.3	Terceiro fluxo alternativo: Usuário informa compromisso inexistente
-1. Este fluxo começa no passo 3 do fluxo básico, quando o paciente informa um compromisso que não existe na base de dados
-2. Quando o paciente clica em pesquisar, o sistema retorna uma mensagem dizendo que não foi encontrado nenhum compromisso com aquele nome.
-a. Caso o paciente preencha com um nome que exista, o sistema irá continuar até o fim do caso de uso.
-b. Caso ele clique no botão cancelar, o sistema retorna para a agenda de compromissos.
+==== Segundo fluxo alternativo: Usuário cancela a ação ====
+# Este fluxo começa no passo 2 do fluxo básico, quando o paciente clica em "cancelar"
+# Quando o paciente clica em cancelar, o sistema retorna para a agenda e aguarda alguma ação do paciente.
 
 
 
-63.	Requerimentos especiais
+==== Terceiro fluxo alternativo: Usuário informa compromisso inexistente ====
+# Este fluxo começa no passo 3 do fluxo básico, quando o paciente informa um compromisso que não existe na base de dados
+# Quando o paciente clica em pesquisar, o sistema retorna uma mensagem dizendo que não foi encontrado nenhum compromisso com aquele nome.
+## Caso o paciente preencha com um nome que exista, o sistema irá continuar até o fim do caso de uso.
+## Caso ele clique no botão cancelar, o sistema retorna para a agenda de compromissos.
+
+
+
+=== Requerimentos especiais ===
 Não há.
-64.	Pré-condições
-64.1	Primeira pré-condição
+=== Pré-condições ===
+==== Primeira pré-condição ====
 O paciente precisa estar logado.
-64.2	Segunda pré-condição
+==== Segunda pré-condição ====
 O paciente deve ser um médico.
 
-64.3	Terceira pré-condição
+==== Terceira pré-condição ====
 O compromisso tem que existir na base de dados
-65.	Pós-condições
-65.1	Pós-condição um
+=== Pós-condições ===
+==== Pós-condição um ====
 
 	
 
-66.	Pontos de extensão
+=== Pontos de extensão ===
 
-Especificação do caso de uso: Editar Compromisso
-67.	Editar Compromisso
-67.1	Breve Descrição
+= Especificação do caso de uso: Editar Compromisso =
+=== Editar Compromisso ===
+==== Breve Descrição ====
 Quando o paciente necessitar fazer alterações em um compromisso, ele selecionará a opção de editar e fará as devidas modificações.
-68.	Fluxo de Eventos
-68.1	Fluxo Básico 
-1. O caso de uso começa quando o paciente seleciona a opção "Ver Agenda"
-2. Ao acessar a agenda, o paciente verá todos os compromissos cadastrados nela. Ao lado de cada um, ele verá um ícone chamado "Editar compromisso". O paciente clicará nele.
-3. O sistema irá exibir a mesma tela de cadastro, com os dados já preenchidos e no lugar do botão "Adicionar compromisso", existirá o botão "Editar compromisso".
-4. O paciente fará as devidas alterações em seu compromisso.
-5. O paciente clicará em "Editar compromisso".
-6. O sistema exibe uma mensagem dizendo que as alterações foram salvas com sucesso
-7.O caso de uso termina quando o sistema retorna para a agenda, exibindo todos os compromissos incluindo o que foi editado.
-68.2	Fluxos Alternativos
-68.2.1	Primeiro fluxo alternativo: Usuário esquece de preencher campos obrigatórios
-1. Este fluxo começa no passo 4 do fluxo básico, quando o paciente está preenchendo os campos e esquece de algum.
-2. quando o paciente clica em editar, o sistema retorna uma mensagem dizendo que campos obrigatórios estão em branco e pede que o paciente os preencha.
-a. Caso o paciente preencha tais dados, o sistema continua a partir do passo 4 e vai até o fim do caso de uso.
-b. Caso ele clique no botão cancelar, o sistema retorna para a agenda de compromissos, sem salvar as alterações no compromisso.
+=== Fluxo de Eventos ===
+==== Fluxo Básico ====
+# O caso de uso começa quando o paciente seleciona a opção "Ver Agenda"
+# Ao acessar a agenda, o paciente verá todos os compromissos cadastrados nela. Ao lado de cada um, ele verá um ícone chamado "Editar compromisso". O paciente clicará nele.
+# O sistema irá exibir a mesma tela de cadastro, com os dados já preenchidos e no lugar do botão "Adicionar compromisso", existirá o botão "Editar compromisso".
+# O paciente fará as devidas alterações em seu compromisso.
+# O paciente clicará em "Editar compromisso".
+# O sistema exibe uma mensagem dizendo que as alterações foram salvas com sucesso
+# O caso de uso termina quando o sistema retorna para a agenda, exibindo todos os compromissos incluindo o que foi editado.
+==== Fluxos Alternativos ====
+==== Primeiro fluxo alternativo: Usuário esquece de preencher campos obrigatórios ====
+# Este fluxo começa no passo 4 do fluxo básico, quando o paciente está preenchendo os campos e esquece de algum.
+# quando o paciente clica em editar, o sistema retorna uma mensagem dizendo que campos obrigatórios estão em branco e pede que o paciente os preencha.
+## Caso o paciente preencha tais dados, o sistema continua a partir do passo 4 e vai até o fim do caso de uso.
+## Caso ele clique no botão cancelar, o sistema retorna para a agenda de compromissos, sem salvar as alterações no compromisso.
 
-68.2.2	Segundo fluxo alternativo: Usuário cancela a ação
-1. Este fluxo começa no passo 2 do fluxo básico, quando o paciente clica em "cancelar"
-2. Quando o paciente clica em cancelar, o sistema retorna para a agenda e aguarda alguma ação do usuário.
+==== Segundo fluxo alternativo: Usuário cancela a ação ====
+# Este fluxo começa no passo 2 do fluxo básico, quando o paciente clica em "cancelar"
+# Quando o paciente clica em cancelar, o sistema retorna para a agenda e aguarda alguma ação do usuário.
 
 
-69.	Requerimentos especiais
+=== Requerimentos especiais ===
 Não há.
-70.	Pré-condições
-70.1	Primeira pré-condição
+=== Pré-condições ===
+==== Primeira pré-condição ====
 O paciente precisa estar logado.
-70.2	Segunda pré-condição
+==== Segunda pré-condição ====
 O paciente deve ser um médico.
 
-70.3	Terceira pré-condição
+==== Terceira pré-condição ====
 O compromisso tem que existir na base de dados
 
-71.	Pós-condições
-71.1	Pós-condição um
+=== Pós-condições ===
+==== Pós-condição um ====
 Se o cadastro não foi cancelado, o sistema salva o compromisso
 	
 
 
 
-72.	Pontos de extensão
-72.1	Compromisso está gerando choque de horário com outro(s) compromisso(s)
-1. Este fluxo se inicia no passo 3 do fluxo básico, quando o paciente altera a data e hora do compromisso para uma data e hora iguais de outro compromisso.
-2. Ao clicar em editar compromisso, o sistema informará que o novo compromisso está dando choque de horário com outro compromisso, e perguntará se o usuário deseja cadastrar mesmo assim.
-       a. Se o paciente aceitar, o sistema salvará o compromisso e retornará para a agenda
-       b. Se o paciente não aceitar, o sistema volta para a tela de cadastro e o usuário pode mudar a data e a hora do compromisso, ou simplesmente cancelar tudo.
+=== Pontos de extensão ===
+==== Compromisso está gerando choque de horário com outro(s) compromisso(s) ====
+# Este fluxo se inicia no passo 3 do fluxo básico, quando o paciente altera a data e hora do compromisso para uma data e hora iguais de outro compromisso.
+# Ao clicar em editar compromisso, o sistema informará que o novo compromisso está dando choque de horário com outro compromisso, e perguntará se o usuário deseja cadastrar mesmo assim.
+       ## Se o paciente aceitar, o sistema salvará o compromisso e retornará para a agenda
+       ## Se o paciente não aceitar, o sistema volta para a tela de cadastro e o usuário pode mudar a data e a hora do compromisso, ou simplesmente cancelar tudo.
 
 
 
-Especificação do caso de uso: Excluir Compromisso
-73.	Excluir Compromisso
-73.1	Breve Descrição
+= Especificação do caso de uso: Excluir Compromisso =
+=== Excluir Compromisso ===
+==== Breve Descrição ====
 Quando o paciente não puder ir à um determinado compromisso ou o compromisso  for cancelado, ele pode excluir esse compromisso.
-74.	Fluxo de Eventos
-74.1	Fluxo Básico 
-1. O caso de uso começa quando o paciente seleciona a opção "Ver Agenda"
-2. Ao acessar a agenda, o paciente verá todos os compromissos cadastrados nela. Ao lado de cada um, ele verá uma caixa de seleção, donde ele poderá marcar um ou mais compromissos. 
+=== Fluxo de Eventos ===
+==== Fluxo Básico ====
+# O caso de uso começa quando o paciente seleciona a opção "Ver Agenda"
+# Ao acessar a agenda, o paciente verá todos os compromissos cadastrados nela. Ao lado de cada um, ele verá uma caixa de seleção, donde ele poderá marcar um ou mais compromissos. 
 O usuário então marca os compromissos que quer excluir
-3. O paciente clicará no botão "excluir"
-6. O sistema então irá informar uma mensagem perguntando se ele tem certeza de que deseja excluir os compromissos selecionados.
-7. O paciente clica em "sim"
-8.O sistema informará uma mensagem dizendo que o(s) compromisso(s) selecionados foi excluído com sucesso.
-9. O caso de uso termina quando o sistema retorna a agenda.
-74.2	Fluxos Alternativos
-74.2.1	Primeiro fluxo alternativo: Usuário desiste de excluir o compromisso
-1. Este fluxo começa no passo 6 do fluxo básico, quando o paciente vê a mensagem de confirmação de exclusão
-2. O paciente clica em "não", e o sistema retorna para a agenda, sem desmarcar com os compromissos marcados
-a.Caso o paciente queira desmarcar, ele clicará no botão "Desfazer marcações", desfazendo todas as marcações.
+# O paciente clicará no botão "excluir"
+# O sistema então irá informar uma mensagem perguntando se ele tem certeza de que deseja excluir os compromissos selecionados.
+# O paciente clica em "sim"
+# O sistema informará uma mensagem dizendo que o(s) compromisso(s) selecionados foi excluído com sucesso.
+# O caso de uso termina quando o sistema retorna a agenda.
+==== Fluxos Alternativos ====
+==== Primeiro fluxo alternativo: Usuário desiste de excluir o compromisso ====
+# Este fluxo começa no passo 6 do fluxo básico, quando o paciente vê a mensagem de confirmação de exclusão
+# O paciente clica em "não", e o sistema retorna para a agenda, sem desmarcar com os compromissos marcados
+## Caso o paciente queira desmarcar, ele clicará no botão "Desfazer marcações", desfazendo todas as marcações.
 
 
 
-75.	Requerimentos especiais
+=== Requerimentos especiais ===
 Não há.
-76.	Pré-condições
-76.1	Primeira pré-condição
+=== Pré-condições ===
+==== Primeira pré-condição ====
 O paciente precisa estar logado.
-76.2	Segunda pré-condição
+==== Segunda pré-condição ====
 O paciente deve ser um médico.
 
-76.3	Terceira pré-condição
+==== Terceira pré-condição ====
 O compromisso tem que existir na base de dados
 
-77.	Pós-condições
-77.1	Pós-condição um
+=== Pós-condições ===
+==== Pós-condição um ====
 Se os compromissos estiverem marcados e nada mais for feito, o sistema não excluirá os compromissos
 	
 
 
-78.	Pontos de extensão
+=== Pontos de extensão ===
 
 
 
-Especificação do caso de uso: Adicionar Alterações no banco de dados
-79.	Adicionar Alterações no banco de dados
-79.1	Breve Descrição
+= Especificação do caso de uso: Adicionar Alterações no banco de dados =
+=== Adicionar Alterações no banco de dados ===
+==== Breve Descrição ====
 Este é um caso de uso com processamento Batch, o sistema vai reunir todos os novos dados enviados por médicos até o momento de sua execução, verificar se são válidos e incluí-los no banco de dados.
-80.	Fluxo de Eventos
-80.1	Fluxo Básico 
-1. O caso de uso se inicia automaticamente ao final de uma semana.
-2. Ao ser executado ele irá reunir todas as informações enviadas como doenças ou sintomas novos cadastrados ou mesmo a exclusão. 
-3. Verificará a validade desses sintomas.
-4.Incluirá as alterações no Banco de dados
-80.2	Fluxos Alternativos
-80.2.1	Primeiro fluxo alternativo: Adição de alterações não programada.
+=== Fluxo de Eventos ===
+==== Fluxo Básico ====
+# O caso de uso se inicia automaticamente ao final de uma semana.
+# Ao ser executado ele irá reunir todas as informações enviadas como doenças ou sintomas novos cadastrados ou mesmo a exclusão. 
+# Verificará a validade desses sintomas.
+# Incluirá as alterações no Banco de dados
+==== Fluxos Alternativos ====
+==== Primeiro fluxo alternativo: Adição de alterações não programada. ====
 
-1. Este fluxo começa antes do passo 1 do fluxo básico, quando o Administrador clica no botão "Adicionar Alterações no Banco de Dados".
-2. Vai para o passo 2 do fluxo básico.
+# Este fluxo começa antes do passo 1 do fluxo básico, quando o Administrador clica no botão "Adicionar Alterações no Banco de Dados".
+# Vai para o passo 2 do fluxo básico.
 
-81.	Requerimentos especiais
+=== Requerimentos especiais ===
 Não há.
-82.	Pré-condições
-82.1	Primeira pré-condição
+=== Pré-condições ===
+==== Primeira pré-condição ====
 Caso aconteça o primeiro fluxo alternativo, o paciente precisa estar logado.
-82.2	Segunda pré-condição
+==== Segunda pré-condição ====
 O paciente deve ser um Administrador.
-83.	Pós-condições
-83.1	Pós-condição um	
-84.	Pontos de extensão
-84.1	Impossível verificar a validade da informação
-1. Este ponto de extensão começa no passo 3 do fluxo básico, quando não é possível verificar a validade da informação.
-2. O sistema passará a informação para a equipe de manutenção verificar a informação.
-3. Continua a executar o passo 3 do fluxo básico.
+=== Pós-condições ===
+==== Pós-condição um ====
+=== Pontos de extensão ===
+==== Impossível verificar a validade da informação ====
+# Este ponto de extensão começa no passo 3 do fluxo básico, quando não é possível verificar a validade da informação.
+# O sistema passará a informação para a equipe de manutenção verificar a informação.
+# Continua a executar o passo 3 do fluxo básico.
 
-Especificação do caso de uso: Importar Agenda do Google
-85.	Adicionar Alterações no banco de dados
-85.1	Breve Descrição
+= Especificação do caso de uso: Importar Agenda do Google =
+=== Adicionar Alterações no banco de dados ===
+==== Breve Descrição ====
 Este é um caso de uso com integração com o sistema de Agenda do Google, o sistema vai importar e sincronizar automaticamente com a Agenda do Google.
-86.	Fluxo de Eventos
-86.1	Fluxo Básico 
-1. O caso de uso começa quando o paciente seleciona a opção "Importar Agenda do Google"
-2. O sistema irá perguntar que agenda o usuário gostaria de adicionar do sistema de agenda do Google da conta associada que o usuário associou no momento em que criou a conta ou a adicionou ao modificar o perfil. 
-3. O sistema adicionará sincronizará a agenda com as agendas do Google selecionadas.
-86.2	Fluxos Alternativos
+=== Fluxo de Eventos ===
+==== Fluxo Básico ====
+# O caso de uso começa quando o paciente seleciona a opção "Importar Agenda do Google"
+# O sistema irá perguntar que agenda o usuário gostaria de adicionar do sistema de agenda do Google da conta associada que o usuário associou no momento em que criou a conta ou a adicionou ao modificar o perfil. 
+# O sistema adicionará sincronizará a agenda com as agendas do Google selecionadas.
+==== Fluxos Alternativos ====
 
-87.	Requerimentos especiais
+=== Requerimentos especiais ===
 Não há.
-88.	Pré-condições
-88.1	Primeira pré-condição
+=== Pré-condições ===
+==== Primeira pré-condição ====
 O paciente precisa estar logado.
-89.	Pós-condições
-89.1	Pós-condição um
-90.	Pontos de extensão
-90.1	Associar conta do Google
-1.	Este ponto de extensão será acessado após o passo 2 do fluxo básico quando não existir nenhuma conta do Google associada.
+=== Pós-condições ===
+==== Pós-condição um ====
+=== Pontos de extensão ===
+==== Associar conta do Google ====
+# Este ponto de extensão será acessado após o passo 2 do fluxo básico quando não existir nenhuma conta do Google associada.
 
-Especificação do caso de uso: Associar conta do Google
-91.	Adicionar Alterações no banco de dados
-91.1	Breve Descrição
+= Especificação do caso de uso: Associar conta do Google =
+=== Adicionar Alterações no banco de dados ===
+==== Breve Descrição ====
 Este é um caso de uso com integração com o sistema de contas do Google.
-92.	Fluxo de Eventos
-92.1	Fluxo Básico 
-1. O caso de uso começa quando o paciente seleciona a opção "associar conda do Google"
-2. O sistema irá solicitar o email e senha da conta do google que será associada. 
-3. O sistema associará a conta.
-92.2	Fluxos Alternativos
-93.	Requerimentos especiais
+=== Fluxo de Eventos ===
+==== Fluxo Básico ====
+# O caso de uso começa quando o paciente seleciona a opção "associar conda do Google"
+# O sistema irá solicitar o email e senha da conta do google que será associada. 
+# O sistema associará a conta.
+==== Fluxos Alternativos ====
+=== Requerimentos especiais ===
 Não há.
-94.	Pré-condições
-94.1	Primeira pré-condição
-95.	Pós-condições
-95.1	Pós-condição um
+=== Pré-condições ===
+==== Primeira pré-condição ====
+=== Pós-condições ===
+==== Pós-condição um ====
 
-96.	Pontos de extensão
+=== Pontos de extensão ===
 
