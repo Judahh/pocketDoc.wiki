@@ -1,5 +1,5 @@
-Sistema de Diagnósticos Pocket Doctor
-Especificação Suplementar
+= Sistema de Diagnósticos Pocket Doctor =
+= Especificação Suplementar =
   
 
 
