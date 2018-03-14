@@ -1,11 +1,5 @@
-= Sistema de Diagnósticos Pocket Doctor =
 = Especificação Suplementar =
-  
 
-
-
-
- 
 
 == Table of Contents ==
 # Introduction
@@ -15,30 +9,29 @@
 ## Referências
 ## Visão Global
 # Funcionalidade
-2.1	Armazenamento em Banco de Dados	3 
-         2.2   Disponibilidade
-         2.3   Tempo de Resposta		
-3.	Usabilidade	3
-3.1	Otimizar o tempo de execução das tarefas	3
-         3.2    Reduzir o tempo de aprendizado do usuário no sistema
-4.	Confiabilidade	3
-4.1	O sistema deve minimizar falhas de armazenamento	3
-5.	Performance	3
-5.1	<Performance Requirement One>	3
-6.	Supportability	3
-6.1	<Supportability Requirement One>	3
-7.	Design Constraints	3
-7.1	<Design Constraint One>	3
-8.	Online User Documentation and Help System Requirements	3
-9.	Purchased Components	3
-10.	Interfaces	3
-10.1	User Interfaces	3
-10.2	Hardware Interfaces	3
-10.3	Software Interfaces	3
-10.4	Communications Interfaces	3
-11.	Licensing Requirements	3
-12.	Legal, Copyright and Other Notices	3
-13.	Applicable Standards	3
+# Armazenamento em Banco de Dados
+## Disponibilidade
+## Tempo de Resposta		
+# Usabilidade
+## Otimizar o tempo de execução das tarefas
+## Reduzir o tempo de aprendizado do usuário no sistema
+# Confiabilidade
+## O sistema deve minimizar falhas de armazenamento
+# Performance
+## <Performance Requirement One>
+# Supportability
+## <Supportability Requirement One>
+# Design Constraints
+## Online User Documentation and Help System Requirements
+# Purchased Components
+# Interfaces
+## User Interfaces
+## Hardware Interfaces
+## Software Interfaces
+## Communications Interfaces
+# Licensing Requirements
+# Legal, Copyright and Other Notices
+# Applicable Standards
  
 Especificação Suplementar
 1.	Introdução
