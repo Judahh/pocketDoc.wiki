@@ -1,6 +1,4 @@
 = Especificação Suplementar =
-
-
 == Table of Contents ==
 # Introduction
 ## Propósito
