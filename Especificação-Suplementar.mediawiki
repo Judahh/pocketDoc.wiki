@@ -1,7 +1,7 @@
 = Especificação Suplementar =
 # Introdução
 ## Propósito
-Especificar quais as prioridades que devem ser levadas em consideração no sistema, de modo a não trazer prejuízos para a empresa e nem para o cliente.
+### Especificar quais as prioridades que devem ser levadas em consideração no sistema, de modo a não trazer prejuízos para a empresa e nem para o cliente.
 ## Escopo
 ## Definições, Siglas e Abreviaturas
 Consulte o glossário.
