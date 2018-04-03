@@ -1,61 +1,61 @@
 = Especificação Suplementar =
-# Introdução
-## Propósito
-### Especificar quais as prioridades que devem ser levadas em consideração no sistema, de modo a não trazer prejuízos para a empresa e nem para o cliente.
-## Escopo
-## Definições, Siglas e Abreviaturas
+== Introdução ==
+=== Propósito ===
+Especificar quais as prioridades que devem ser levadas em consideração no sistema, de modo a não trazer prejuízos para a empresa e nem para o cliente.
+=== Escopo ===
+=== Definições, Siglas e Abreviaturas ===
 Consulte o glossário.
-## Referências
-## Visão geral
-# Funcionalidade 
-## Armazenamento em Banco de Dados
+=== Referências ===
+=== Visão geral ===
+== Funcionalidade ==
+=== Armazenamento em Banco de Dados ===
 O sistema deve guardar todas as informações em bancos de dados, para maior segurança.	
-## Disponibilidade
+=== Disponibilidade ===
 O sistema deve estar disponível 24 horas por dia, 7 dias por semana.
-## Tempo de resposta
+=== Tempo de resposta ===
 Ao carregar uma tela, o tempo não pode ser maior que 5 segundos.
-# Usabilidade
+== Usabilidade ==
 O sistema será implementado de forma a oferecer ao usuário interfaces e mecanismos de navegação capazes de:
-## Otimizar o tempo de execução das tarefas
-## Reduzir o tempo de aprendizagem do usuário no uso do sistema
-# Confiabilidade
-## O sistema deve minimizar falhas de armazenamento
+=== Otimizar o tempo de execução das tarefas ===
+=== Reduzir o tempo de aprendizagem do usuário no uso do sistema ===
+== Confiabilidade ==
+=== O sistema deve minimizar falhas de armazenamento ===
 Quando, por exemplo, o usuário estiver cadastrando uma doença, o sistema deve impedir que haja redundância e inconsistência de informações.
-## O sistema deve sempre pedir a confirmação das ações
+=== O sistema deve sempre pedir a confirmação das ações ===
 Quando, por exemplo, o usuário estiver editando uma doença, o sistema deve perguntar se ele deseja confirmar essa ação.
-## Autenticidade
+=== Autenticidade ===
 Tratamento de acesso de usuários a funcionalidades do sistema conforme o perfil definido.
-# Performance
-## Desempenho
+== Performance ==
+=== Desempenho ===
 Tempo de resposta das informações deverá o menor possível.
-## Acessos simultâneos
+=== Acessos simultâneos ===
 Número de acessos simultâneos limitados pela capacidade de processamento do servidor.
-# Suportabilidade
-## Implementação
+== Suportabilidade ==
+=== Implementação ===
 O sistema deve ser construído de maneira simplificada, para facilitar futuras manutenções.
-# Restrições de Design
-## Padrões de design 
+== Restrições de Design ==
+=== Padrões de design === 
 O sistema deverá estar conforme o padrão HTML 5.
-# Documentação do Usuário Online e Requisitos do Sistema de Ajuda
-## Manual do usuário
+== Documentação do Usuário Online e Requisitos do Sistema de Ajuda ==
+=== Manual do usuário ===
 Somente os médicos terão acesso.
-## Ajuda online
+=== Ajuda online ===
 A ajuda geral e específica de um contexto estará disponível para todas as funções contidas no sistema.
-## Guia de instalação, configuração e arquivos leia-me.
+=== Guia de instalação, configuração e arquivos leia-me ===
 Não serão necessários.
-# Componentes Comprados
-# Interfaces
-## Interface do usuário
+== Componentes Comprados ==
+== Interfaces ==
+=== Interface do usuário ===
 Interface bem atraente, com fotos de profissionais fazendo análises, diagnósticos em pacientes , etc, agenda de compromissos com botões de edição e exclusão para cada compromisso e, para cada compromisso registrado, o local terá um campo para importar uma foto, de modo a facilitar o usuário na localização do lugar.
-## Interface de hardware
+=== Interface de hardware ===
 O sistema funcionará em computadores, tablets, smartphones.O desempenho irá variar de máquina para máquina.
-## Interface de software
+=== Interface de software ===
 O sistema funcionará em quaisquer plataformas, incluindo Android, IOS, Symbian.
-## Comunicação de Interface
+=== Comunicação de Interface ===
 A comunicação com os usuários será realizada por dispositivos com acesso à internet, já a comunicação com os fornecedores será realizada por servidores remotos dos próprios fornecedores.
-# Requisitos de Licenciamento
+== Requisitos de Licenciamento ==
 Inicialmente, o sistema estará disponível para uso gratuitamente.
-# Direitos Legais, Jurídicos e Outros Avisos
+== Direitos Legais, Jurídicos e Outros Avisos ==
 Não será permitido cópias ilegais, e nem ganhos ilícitos as custas de nossas informações.
-# Normas Aplicáveis
+== Normas Aplicáveis ==
 O sistema deve ser compatível com os padrões web existentes.
